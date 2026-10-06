@@ -1,8 +1,8 @@
-repo: "https://github.com/thesofproject/sof.git"
+repo: "https://chrome-internal.googlesource.com/chromeos/third_party/sound-open-firmware-private"
 branch: "mt8188/v0.2"
-commit: "4b0cb077f73dd4a48afbbd37824080bae050fb83"
+commit: "fdc1aa77bbb635aa0655060cda4ad1728ff77472"
 tarball: "sof-binary-mt8188"
-version: "0.2.0"
+version: "0.3.0"
 firmware: {
   docker: {
     use: true
@@ -13,10 +13,10 @@ firmware: {
 artifact: {
   name: "sof-mt8188.ri"
   built_path: "build_mt8188_xcc/sof-mt8188.ri"
-  sha256: "978ead66fc98666dce28ed4e40b13f332c76bd7260a5c0057d7e17f40449c55c"
+  sha256: "5321577ae38a7d941fc6d54350ffd3e214e9746926f86dd73b8e4a254529c2bb"
 }
 artifact: {
   name: "sof-mt8188.ldc"
   built_path: "build_mt8188_xcc/sof-mt8188.ldc"
-  sha256: "2aca366c2c6955abf80bef9b2d9690ffc79e3a7d06b41024695814b42379635d"
+  sha256: "4fa61c9a3355eb2db7b1806b31d22b7ba23ea75b290ff3264cf51f855b45ebab"
 }
