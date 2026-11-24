@@ -12,7 +12,7 @@ or portage actions."
 LICENSE="BSD-Google"
 SLOT="0"
 KEYWORDS="-* arm64 arm"
-IUSE="zephyr_ec asurada-connectivitynext asurada-kernelnext asurada64 kernel-5_4"
+IUSE="zephyr_ec asurada-connectivitynext asurada-kernelnext kernel-5_4"
 S="${WORKDIR}"
 
 # Add dependencies on other ebuilds from within this board overlay
@@ -29,8 +29,6 @@ src_install() {
 		doappid "{CF9FCFA1-774A-42CB-80FC-AE7EA1D35477}" "CHROMEBOOK"
 	elif use asurada-kernelnext; then
 		doappid "{32BD59CB-B6E7-426A-8D90-7A9C990959FA}" "CHROMEBOOK"
-	elif use asurada64; then
-		doappid "{C376B12F-6C0D-449B-9ECD-2D2DC04E917D}" "CHROMEBOOK"
 	else
 		doappid "{08F65CC8-BCFB-414F-9B49-DAB2996D2E71}" "CHROMEBOOK"
 	fi
