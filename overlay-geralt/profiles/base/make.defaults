@@ -19,9 +19,6 @@ USE="${USE} unibuild has_chromeos_config_bsp"
 # Enable TFLite Neuron Delegate to accelerate ML workloads on APU.
 USE="${USE} mtk_neuron_delegate"
 
-# Select libcamera and libcamera-mtkisp7
-USE="${USE} libcamera libcamera-mtkisp7"
-
 # Enable single frame super resolution.
 USE="${USE} camera_feature_super_res"
 
