@@ -21,12 +21,7 @@ SLOT="0"
 KEYWORDS="*"
 
 S="${WORKDIR}"
-DEPEND="
-	chromeos-base/fibocom-firmware
-	chromeos-base/modem-fw-dlc-guybrush-fm350
-	chromeos-base/modem-fw-dlc-guybrush360-l850
-	chromeos-base/modem-fw-dlc-nipperkin
-"
+DEPEND=""
 RDEPEND="${DEPEND}"
 
 src_install() {
