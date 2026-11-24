@@ -64,3 +64,6 @@ USE="${USE} ondevice_grammar"
 
 # Enable Crosier testing support.
 USE="${USE} crosier_binary"
+
+# This indicates that the board transitions from kernel v4.x to kernel v5.x
+USE="${USE} uprev-4-to-5"
