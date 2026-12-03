@@ -1,0 +1,9 @@
+DEFINED_PHASES=-
+DESCRIPTION=Chrome OS BSP virtual package
+EAPI=7
+HOMEPAGE=http://src.chromium.org
+KEYWORDS=-* amd64 x86
+LICENSE=metapackage
+RDEPEND=chromeos-base/chromeos-bsp-snappy
+SLOT=0
+_md5_=78ddbe5daf1d1b1818210862f1844cb4
