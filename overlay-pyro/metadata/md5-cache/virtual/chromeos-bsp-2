@@ -1,0 +1,9 @@
+DEFINED_PHASES=-
+DESCRIPTION=Chrome OS BSP virtual package
+EAPI=7
+HOMEPAGE=http://src.chromium.org
+KEYWORDS=-* amd64 x86
+LICENSE=metapackage
+RDEPEND=chromeos-base/chromeos-bsp-pyro
+SLOT=0
+_md5_=9d050b5d6de168a94901a8663ccf0e35
