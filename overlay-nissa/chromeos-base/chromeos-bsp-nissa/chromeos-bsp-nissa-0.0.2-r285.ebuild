@@ -10,7 +10,7 @@ CROS_WORKON_TREE="776139a53bc86333de8672a51ed7879e75909ac9"
 CROS_WORKON_PROJECT="chromiumos/infra/build/empty-project"
 CROS_WORKON_LOCALNAME="platform/empty-project"
 
-inherit appid cros-ish-utils cros-unibuild cros-workon udev
+inherit appid cros-unibuild cros-workon udev
 
 DESCRIPTION="Ebuild which pulls in any necessary ebuilds as dependencies
 or portage actions."
@@ -18,17 +18,6 @@ or portage actions."
 LICENSE="BSD-Google"
 KEYWORDS="* amd64 x86"
 IUSE="adlnrvp bootimage nirva nissa2 nissa-arc-t nissa-cbx nissa-kernelnext zephyr_ec zephyr_ish nissa-pvs"
-
-RESTRICT="mirror"
-
-GS_FW_BUCKET="gs://chromeos-binaries/HOME/bcs-nissa-private/overlay-nissa-private/chromeos-base/chromeos-firmware-nissa"
-SRC_URI="
-	zephyr_ish? ( ${GS_FW_BUCKET}/Trulo_ISH.16211.0.0.tbz2 )
-	zephyr_ish? ( ${GS_FW_BUCKET}/Pujjolo_ISH.16433.2.229.tbz2 )
-	zephyr_ish? ( ${GS_FW_BUCKET}/Lite_ISH.16421.0.0.tbz2 )
-	zephyr_ish? ( ${GS_FW_BUCKET}/Uldrenite_ISH.16367.0.0.tbz2 )
-	zephyr_ish? ( ${GS_FW_BUCKET}/Kaladin_ISH.16463.2.178.tbz2 )
-"
 
 # Add dependencies on other ebuilds from within this board overlay
 RDEPEND="
@@ -43,15 +32,6 @@ DEPEND="
 	bootimage? ( sys-boot/chromeos-bootimage:= )
 	zephyr_ec? ( chromeos-base/chromeos-zephyr:= )
 "
-BDEPEND="
-	chromeos-base/chromeos-config-host
-"
-
-export CROS_ISH_UTILS_INSTALL_PATH="/lib/firmware/intel"
-
-src_unpack() {
-	cros-ish-utils-src-unpack
-}
 
 src_install() {
 	if use adlnrvp; then
@@ -80,8 +60,6 @@ src_install() {
 	# Install platform specific config files for power_manager.
 	insinto "/usr/share/power_manager/board_specific"
 	doins "${FILESDIR}"/powerd_prefs/*
-
-	cros-ish-utils-src-install
 
 	dosbin "${FILESDIR}/r8169_aspm_quirk.sh"
 }
