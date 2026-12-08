@@ -43,10 +43,8 @@
             <Limit name="measured-frame-rate-176x144" range="369-814" /> <!-- N=192 -->
         </MediaCodec>
         <MediaCodec name="c2.android.vp8.encoder" type="video/x-vnd.on2.vp8" update="true">
-            <!-- measured 98%:38-239 med:198 FLAKY(mn=36.4 < 39 - 240 < mx=240.2) variance:2.5 -->
-            <Limit name="measured-frame-rate-320x180" range="77-120" /> <!-- N=166 -->
-            <!-- measured 98%:23-94 med:27 SLOW FLAKY(13 - 94 < mx=98.3) -->
-            <Limit name="measured-frame-rate-640x360" range="26-57" /> <!-- N=270 v98%=2.0 -->
+            <Limit name="measured-frame-rate-320x180" range="196-287" /> <!-- N=272 v98%=1.7 -->
+            <Limit name="measured-frame-rate-640x360" range="103-162" /> <!-- N=296 v98%=1.6 -->
             <Limit name="measured-frame-rate-1280x720" range="23-23" /> <!-- N=146 v98%=1.4 -->
             <Limit name="measured-frame-rate-1920x1080" range="17-17" /> <!-- N=146 v98%=1.7 -->
         </MediaCodec>
