@@ -28,7 +28,7 @@ DEPEND="
 	=sys-firmware/realtek-rts5453-GOOG0E00-firmware-16.18.4
 	=sys-firmware/realtek-rts5453vb-GOOG0U00-firmware-16.18.4
 	=sys-firmware/realtek-rts5453vb-GOOG0W00-firmware-16.14.4
-	=sys-firmware/realtek-rts5453vb-GOOG0X00-firmware-16.18.4
+	=sys-firmware/realtek-rts5453vb-GOOG0X00-firmware-16.22.4
 	=sys-firmware/ti-tps6699x-GOOG0K00-firmware-19.32.8-r2
 "
 RDEPEND="${DEPEND}"
