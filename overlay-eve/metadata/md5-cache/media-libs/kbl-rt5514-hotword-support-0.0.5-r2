@@ -5,5 +5,5 @@ KEYWORDS=*
 LICENSE=LICENCE.adsp_sst
 SLOT=0
 SRC_URI=gs://chromeos-localmirror/distfiles/kbl-rt5514-hotword-support-0.0.5.tbz2
-_eclasses_=cros-binary	8d92a34eb534ad68084cd638fc329d74
+_eclasses_=cros-binary	2412b9f50375ea790c672f9d1c32b30f
 _md5_=cc00c9fda95a51d5ec3ec77418b23f44

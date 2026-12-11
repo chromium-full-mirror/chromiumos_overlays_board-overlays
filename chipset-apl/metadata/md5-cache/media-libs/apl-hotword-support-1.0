@@ -5,5 +5,5 @@ KEYWORDS=-* x86 amd64
 LICENSE=Google-TOS
 SLOT=0
 SRC_URI=gs://chromeos-localmirror/distfiles/apl-hotword-support-1.0.tbz2
-_eclasses_=cros-binary	8d92a34eb534ad68084cd638fc329d74
+_eclasses_=cros-binary	2412b9f50375ea790c672f9d1c32b30f
 _md5_=12bfe12cbe1f2c45b1157157587924e6
