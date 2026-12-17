@@ -12,6 +12,11 @@ BOARD_COMPILER_FLAGS="-march=armv8-a+crc+crypto -mtune=cortex-a57 -ftree-vectori
 BOARD_RUSTFLAGS="-Ctarget-feature=+armv8-a,+crc,+aes,+neon,+sha2"
 USE="${USE} march_armv8-a"
 
+# MT8173's Cortex-A53 cores are affected by erratum 843419. Make the linker
+# work around it for the 64-bit userspace (b/336826209). The kernel is covered
+# separately by CONFIG_ARM64_ERRATUM_843419.
+LDFLAGS="-Wl,--fix-cortex-a53-843419"
+
 # Turn on the video cards this board uses.
 VIDEO_CARDS="mediatek powervr"
 
