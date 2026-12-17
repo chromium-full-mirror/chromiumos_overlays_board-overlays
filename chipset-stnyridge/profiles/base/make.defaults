@@ -5,7 +5,10 @@
 LINUX_FIRMWARE=""
 USE=""
 
-BOARD_COMPILER_FLAGS="-march=bdver4 -mno-tbm"
+# Disable Excavator-only ISA extensions (TBM, XOP, FMA4) not supported on
+# Intel or AMD Zen CI builders so board unit tests (e.g., vboot_reference
+# vb2_common2_tests) do not SIGILL when run natively on builders.
+BOARD_COMPILER_FLAGS="-march=bdver4 -mno-tbm -mno-xop -mno-fma4"
 BOARD_RUSTFLAGS="-Ctarget-cpu=bdver4"
 USE="${USE} march_bdver4"
 
